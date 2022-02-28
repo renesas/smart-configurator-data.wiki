@@ -16,16 +16,16 @@ Nevertheless, the key parts if of the BDF file will be explained below:
 
 # File information
 ## Clock information
-All clock settings made in the Clocks page will be dumped under the <clock> element. 
+All clock settings made in the Clocks page will be dumped under the \<clock\> element. 
 If there are any settings that should be changed, it is recommended that you re-export the BDF file after entering new values on the Clocks page. 
-When this BDF is imported and selected as the active board, the clock settings will default to the values set in the BDF file <clock> element. 
+When this BDF is imported and selected as the active board, the clock settings will default to the values set in the BDF file \<clock\> element. 
 
 ![image](https://user-images.githubusercontent.com/6845688/155947524-932d3013-0f1e-431f-aefb-fdde397cd80f.png)
 ![image](https://user-images.githubusercontent.com/6845688/155948245-a06b5a94-e82e-4287-99a7-3061a98d8c9c.png)
 
 
 ## System information
-The <system> contains a single piece of information on the On-chip debug settings. 
+The \<system\> contains a single piece of information on the On-chip debug settings. 
 This information will be reflected back to the Systems page. 
 An additional effect of this information is that it will also be reflected as the default on-chip debug settings on the e2studio debug settings. 
 
@@ -33,8 +33,8 @@ An additional effect of this information is that it will also be reflected as th
 ![image](https://user-images.githubusercontent.com/6845688/155948341-b8eaede4-9df7-4bf3-8378-49dd7d853637.png)
 
 ## Pin information
-The <pin> element contains a list of all pin assignements that should be made for your board. 
-When this BDF is imported and selected as the active board, pin functions will automatically be assigned to the port as specified in each <function> element.  
+The \<pin\> element contains a list of all pin assignements that should be made for your board. 
+When this BDF is imported and selected as the active board, pin functions will automatically be assigned to the port as specified in each \<function\> element.  
 
 ![image](https://user-images.githubusercontent.com/6845688/155948671-4893fb75-382f-4d9e-ad6c-6c90904085d7.png)
 ![image](https://user-images.githubusercontent.com/6845688/155948164-0a1971ab-6fc5-4539-b449-84bfbe8987e2.png)
